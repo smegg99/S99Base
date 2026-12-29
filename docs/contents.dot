@@ -6,7 +6,7 @@ digraph contents {
   edge [fontname="Arial", fontsize=10, arrowsize=0.7];
   root [label="S99Base", shape=box];
   release [label="{release|ghreleases: GitHub releases + assets\lmdlocale: localized Markdown\lpad: PAD 3.11 listings\lversion: release tag comparison\l}"];
-  work [label="{work|applife: application shutdown\ldaemon: HTTP over Unix sockets\l}"];
-  common [label="{common|ttlcache: shared TTL cache\lpool: bounded worker pool\l}"];
+  work [label="{work|work: service goroutines + state delivery\lapplife: application shutdown\ldaemon: HTTP over Unix sockets\l}"];
+  common [label="{common|atomicfile: whole-file replacement\ldevice: lasting device name\lttlcache: shared TTL cache\lpool: bounded worker pool\l}"];
   root -> { release work common } [dir=none];
 }
